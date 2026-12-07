@@ -6,6 +6,7 @@ from django.db import models
 Document_Status_CHOICES = [
     ('draft', 'Draft'),
     ('published', 'Published'),
+    ('archived', 'Archived')
 
 ]
 class Document(models.Model):
@@ -38,3 +39,4 @@ class Tag(models.Model):
     id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
     name= models.CharField(max_length=100, unique=True)
     documents = models.ManyToManyField(Document, related_name='tags', blank=True)
+    

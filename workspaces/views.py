@@ -2,12 +2,22 @@ from django.shortcuts import render
 from .models import Workspace, WorkspaceMember
 from .serializers import WorkspaceSerializer, WorkspaceMemberSerializer
 from rest_framework.viewsets import ModelViewSet
+from django.db import transaction
 
 # Create your views here.
 class WorkspaceModelViewSet(ModelViewSet):
     queryset=Workspace.objects.all()
     serializer_class=WorkspaceSerializer
 
+    @transaction.atomic
+    def perform_create(self, serializer):
+        workspace = serializer.save()
+        # Add the creator as a member of the workspace
+        WorkspaceMember.objects.create(workspace=workspace, user=self.request.user)
+
 class WorkspaceMemberModelViewSet(ModelViewSet):
     queryset=WorkspaceMember.objects.all()
     serializer_class=WorkspaceMemberSerializer
+
+
+    

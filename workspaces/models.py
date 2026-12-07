@@ -21,3 +21,11 @@ class WorkspaceMember(models.Model):
     user=  models.ForeignKey('users.User', on_delete=models.CASCADE, related_name='workspace_memberships')
     role= models.CharField(max_length=10, choices=Role_CHOICES)
     joined_at = models.DateTimeField(auto_now_add=True)
+    
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(
+                fields=['workspace', 'user'],
+                    name='unique_workspace_member'
+            )
+        ]

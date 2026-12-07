@@ -1,11 +1,16 @@
 from rest_framework.serializers import ModelSerializer
+from rest_framework import serializers
 from .models import Workspace, WorkspaceMember
 
 
 class WorkspaceSerializer(ModelSerializer):
+    member_count = serializers.SerializerMethodField()
     class Meta:
         model = Workspace
         fields = "__all__"  
+
+    def get_memer_count(self, obj):
+        return obj.members.count()
 
 
 class WorkspaceMemberSerializer(ModelSerializer):
