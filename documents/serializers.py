@@ -29,4 +29,4 @@ class TagModelSerializer(ModelSerializer):
         model= Tag
         fields = "__all__"
     def get_tag_count(self, obj):
-        return obj.tags.count()
+        return obj.documents.count()

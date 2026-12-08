@@ -9,7 +9,7 @@ class WorkspaceSerializer(ModelSerializer):
         model = Workspace
         fields = "__all__"  
 
-    def get_memer_count(self, obj):
+    def get_member_count(self, obj):
         return obj.members.count()
 
 
