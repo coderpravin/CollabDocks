@@ -1,0 +1,765 @@
+{
+  "info": {
+    "_postman_id": "5f3406b4-bfde-40da-9da0-62f4cd78402d",
+    "name": "CollabDockProje",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "28876780",
+    "_collection_link": "https://go.postman.co/collection/28876780-5f3406b4-bfde-40da-9da0-62f4cd78402d?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Users",
+      "item": [
+        {
+          "name": "Get Users",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/users/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "users",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get User",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/users/f8b91d7d-9b9b-40d5-87c7-37dca1eb48e5",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "users",
+                "f8b91d7d-9b9b-40d5-87c7-37dca1eb48e5"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Workspaces",
+      "item": [
+        {
+          "name": "List Workspaces",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/workspaces/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "workspaces",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Workspace Members",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/workspaces/49f9330a-e804-452c-a16e-a28a2de9968c/members/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "workspaces",
+                "49f9330a-e804-452c-a16e-a28a2de9968c",
+                "members",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Workspace Summary",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/workspaces/49f9330a-e804-452c-a16e-a28a2de9968c/summary/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "workspaces",
+                "49f9330a-e804-452c-a16e-a28a2de9968c",
+                "summary",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Workspace Details",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/workspaces/49f9330a-e804-452c-a16e-a28a2de9968c",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "workspaces",
+                "49f9330a-e804-452c-a16e-a28a2de9968c"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update Workspace",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/workspaces/49f9330a-e804-452c-a16e-a28a2de9968c",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "workspaces",
+                "49f9330a-e804-452c-a16e-a28a2de9968c"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete Workspace",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/workspaces/eda3f191-8fd5-4b64-915b-b613df309005/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "workspaces",
+                "eda3f191-8fd5-4b64-915b-b613df309005",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Create Workspace",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"College ERP Project\",\n    \"owner\": \"f5679df9-ce01-483a-b949-2e8ce35baafd\",\n    \"is_active\": true\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/workspaces/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "workspaces",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Add Member",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"College ERP Project\",\n    \"owner\": \"f5679df9-ce01-483a-b949-2e8ce35baafd\",\n    \"is_active\": true\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/workspaces/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "workspaces",
+                ""
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Document",
+      "item": [
+        {
+          "name": "List Documents",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/documents/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "documents",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Create Documents",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"title\": \"Leave Application Policy\",\n    \"content\": \"Employees must submit leave applications at least 3 days before the planned leave. Emergency leaves require manager approval.\",\n    \"status\": \"draft\",\n    \"workspace\": \"49f9330a-e804-452c-a16e-a28a2de9968c\",\n    \"created_by\": \"f5679df9-ce01-483a-b949-2e8ce35baafd\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/documents/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "documents",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete Documents",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"title\": \"Leave Application Policy\",\n    \"content\": \"Employees must submit leave applications at least 3 days before the planned leave. Emergency leaves require manager approval.\",\n    \"status\": \"draft\",\n    \"workspace\": \"49f9330a-e804-452c-a16e-a28a2de9968c\",\n    \"created_by\": \"f5679df9-ce01-483a-b949-2e8ce35baafd\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/documents/9c94a278-ba1f-4f39-9793-954e4c4ac7a1/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "documents",
+                "9c94a278-ba1f-4f39-9793-954e4c4ac7a1",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Details Document",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"id\": \"b152cb30-bb93-4894-b1b4-3cea7e186398\",\n    \"title\": \"Signal Test Document\",\n    \"content\": \"Testing signal Update Done\",\n    \"status\": \"draft\",\n    \"updated_at\": \"2026-12-09T13:23:20.733271Z\",\n    \"workspace\": \"49f9330a-e804-452c-a16e-a28a2de9968c\",\n    \"created_by\": \"f5679df9-ce01-483a-b949-2e8ce35baafd\"\n    \n \n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/documents/b152cb30-bb93-4894-b1b4-3cea7e186398/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "documents",
+                "b152cb30-bb93-4894-b1b4-3cea7e186398",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update Document",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/documents/b152cb30-bb93-4894-b1b4-3cea7e186398",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "documents",
+                "b152cb30-bb93-4894-b1b4-3cea7e186398"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Comments",
+      "item": [
+        {
+          "name": "List Comments",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/comments/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "comments",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Comment Details",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/comments/44ce8e18-75ca-4bb6-a690-d3fc21c8c80e/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "comments",
+                "44ce8e18-75ca-4bb6-a690-d3fc21c8c80e",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Create Comment",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"document\": \"1c908011-da93-4385-b6f5-4decbe79876d\",\n    \"author\": \"f8b91d7d-9b9b-40d5-87c7-37dca1eb48e5\",\n    \"content\": \"Please review this document In Version 2.\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/comments/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "comments",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update Comment",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"document\": \"1c908011-da93-4385-b6f5-4decbe79876d\",\n    \"author\": \"f8b91d7d-9b9b-40d5-87c7-37dca1eb48e5\",\n    \"content\": \"Please review this document In Version 2 Again Updated.\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/comments/50dfbad4-3941-4153-9b63-f0d77da47afb/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "comments",
+                "50dfbad4-3941-4153-9b63-f0d77da47afb",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete Comment",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"document\": \"1c908011-da93-4385-b6f5-4decbe79876d\",\n    \"author\": \"f8b91d7d-9b9b-40d5-87c7-37dca1eb48e5\",\n    \"content\": \"Please review this document In Version 2 Again Updated.\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/comments/50dfbad4-3941-4153-9b63-f0d77da47afb/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "comments",
+                "50dfbad4-3941-4153-9b63-f0d77da47afb",
+                ""
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Audit Log",
+      "item": [
+        {
+          "name": "All Audit Log",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/audits/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "audits",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Filter By Start Date",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/audits/?start_date=2026-12-08",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "audits",
+                ""
+              ],
+              "query": [
+                {
+                  "key": "start_date",
+                  "value": "2026-12-08"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Filter By Actor",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/audits/?actor=f5679df9-ce01-483a-b949-2e8ce35baafd",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "audits",
+                ""
+              ],
+              "query": [
+                {
+                  "key": "actor",
+                  "value": "f5679df9-ce01-483a-b949-2e8ce35baafd",
+                  "id": 0
+                },
+                {
+                  "key": "start_date",
+                  "value": "2026-12-08",
+                  "type": "text",
+                  "id": 1,
+                  "disabled": true
+                },
+                {
+                  "key": "end_date",
+                  "value": "2026-12-10",
+                  "type": "text",
+                  "id": 2,
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Filter By Combine",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/audits/?actor=f5679df9-ce01-483a-b949-2e8ce35baafd&start_date=2026-12-08&end_date=2026-12-10",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "audits",
+                ""
+              ],
+              "query": [
+                {
+                  "key": "actor",
+                  "value": "f5679df9-ce01-483a-b949-2e8ce35baafd"
+                },
+                {
+                  "key": "start_date",
+                  "value": "2026-12-08"
+                },
+                {
+                  "key": "end_date",
+                  "value": "2026-12-10"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Filter By End Date",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/audits/?end_date=2026-12-10",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "audits",
+                ""
+              ],
+              "query": [
+                {
+                  "key": "end_date",
+                  "value": "2026-12-10"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
